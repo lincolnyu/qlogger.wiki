@@ -1,0 +1,1 @@
+A logger written in C# that writes logs to various textual output including text file, console etc. supporting desired features such as in line character changing.
